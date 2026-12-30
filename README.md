@@ -1,5 +1,7 @@
 # Treecreeper check
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-treecreeper-dev-check-81c3d2bf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-treecreeper-dev-check-81c3d2bf)
+
 A GitHub Action that checks the agent skills and MCP servers in a repository against the
 [Treecreeper](https://treecreeper.dev) record. The job fails when one of them is flagged, has changed since you
 approved it, or is new.
